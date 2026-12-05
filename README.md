@@ -1,12 +1,12 @@
 <!-- ═══════════════════════  BANNER  ═══════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,60:7A0F14,100:FF2D2D&height=210&section=header&text=Jhonny%20Mello&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=ADS%20%E2%80%A2%20Jovem%20Aprendiz%20%E2%80%A2%20Dev%20J%C3%BAnior&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Banner Jhonny Mello"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,60:7A0F14,100:FF2D2D&height=210&section=header&text=Jhonny%20Mello&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=Desenvolvedor%20de%20Sistemas%20%E2%80%A2%20Dev%20J%C3%BAnior&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Banner Jhonny Mello"/>
 </p>
 
 <!-- ═══════════════════════  TYPING  ═══════════════════════ -->
 <p align="center">
   <a href="https://github.com/JhonnyNob">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF2D2D&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Jhonny+%F0%9F%91%8B;Estudante+de+ADS;Jovem+Aprendiz;Dev+J%C3%BAnior;PHP+%7C+JavaScript+%7C+Python+%7C+Java+%7C+C%2B%2B" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=FF2D2D&center=true&vCenter=true&width=520&lines=Ol%C3%A1%2C+eu+sou+o+Jhonny+%F0%9F%91%8B;Desenvolvedor+de+Sistemas;Dev+J%C3%BAnior;PHP+%7C+JavaScript+%7C+Python+%7C+Java+%7C+C%2B%2B" alt="Typing SVG"/>
   </a>
 </p>
 
@@ -25,14 +25,14 @@
 <tr>
 <td width="60%" valign="top">
 
-Me chamo **Jhonny Mello Teixeira Souza**.
+Meu nome é **Jhonny Mello Teixeira Souza**.
 
-Estudo **Análise e Desenvolvimento de Sistemas**, trabalho como **jovem aprendiz** e estou construindo meu caminho como **dev júnior**, aprendendo na prática, um projeto de cada vez.
+Sou **Desenvolvedor e Analista de Sistemas** e estou construindo meu caminho como dev.
 
 ```txt
 > nome      : Jhonny Mello Teixeira Souza
 > formação  : Análise e Desenvolvimento de Sistemas
-> atuação   : Jovem Aprendiz · Dev Júnior
+> atuação   : Desenvolvedor e Analista de Sistemas
 > projeto   : ALMOX
 ```
 
@@ -86,11 +86,6 @@ Estudo **Análise e Desenvolvimento de Sistemas**, trabalho como **jovem aprendi
 
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JhonnyNob&bg_color=0D0D0D&color=E6E6E6&line=FF2D2D&point=FFFFFF&area=true&area_color=FF2D2D&title_color=FF2D2D&hide_border=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Activity Graph"/>
-</p>
-
-<!-- ═══════════════════════  TROFÉUS  ═══════════════════════ -->
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JhonnyNob&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub Trophies"/>
 </p>
 
 ---
