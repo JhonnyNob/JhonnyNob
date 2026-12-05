@@ -38,7 +38,7 @@ Sou **Desenvolvedor e Analista de Sistemas** e estou construindo meu caminho com
 
 </td>
 <td width="40%" align="center" valign="middle">
-  <img src="https://github-readme-stats.vercel.app/api?username=JhonnyNob&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FF2D2D&icon_color=FF2D2D&text_color=E6E6E6&rank_icon=github&locale=pt-br&card_width=320" alt="GitHub Stats"/>
+  <img src="https://raw.githubusercontent.com/JhonnyNob/JhonnyNob/output/stats.svg" alt="GitHub Stats"/>
 </td>
 </tr>
 </table>
@@ -69,9 +69,9 @@ Sou **Desenvolvedor e Analista de Sistemas** e estou construindo meu caminho com
 
 <p align="center">
   <a href="https://github.com/JhonnyNob/ALMOX">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=JhonnyNob&repo=ALMOX&bg_color=0D0D0D&title_color=FF2D2D&text_color=E6E6E6&icon_color=FF2D2D&border_color=7A0F14&locale=pt-br" alt="ALMOX"/>
+    <img src="https://raw.githubusercontent.com/JhonnyNob/JhonnyNob/output/repo-ALMOX.svg" alt="ALMOX"/>
   </a>
-  <!-- Para adicionar mais projetos, duplique o bloco <a> acima e troque o nome do repo -->
+  <!-- Para adicionar mais projetos: coloque o nome do repo no fim da linha "Gerar cards" em .github/workflows/snake.yml, depois duplique o bloco <a> acima trocando ALMOX pelo nome do repo -->
 </p>
 
 ---
@@ -80,12 +80,12 @@ Sou **Desenvolvedor e Analista de Sistemas** e estou construindo meu caminho com
 ## <img src="https://img.shields.io/badge/-%20-FF2D2D?style=flat-square" height="18"/> Estatísticas
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhonnyNob&layout=compact&langs_count=8&hide_border=true&bg_color=0D0D0D&title_color=FF2D2D&text_color=E6E6E6&locale=pt-br" alt="Top Languages"/>
+  <img height="170" src="https://raw.githubusercontent.com/JhonnyNob/JhonnyNob/output/top-langs.svg" alt="Top Languages"/>
   <img height="170" src="https://streak-stats.demolab.com?user=JhonnyNob&locale=pt_BR&hide_border=true&background=0D0D0D&ring=FF2D2D&fire=FF2D2D&currStreakLabel=FF2D2D&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=E6E6E6&dates=8B8B8B&stroke=2A2A2A" alt="GitHub Streak"/>
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=JhonnyNob&bg_color=0D0D0D&color=E6E6E6&line=FF2D2D&point=FFFFFF&area=true&area_color=FF2D2D&title_color=FF2D2D&hide_border=true&custom_title=Atividade%20de%20contribui%C3%A7%C3%B5es" alt="Activity Graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/JhonnyNob/JhonnyNob/output/activity.svg" alt="Activity Graph"/>
 </p>
 
 ---
